@@ -1,0 +1,5 @@
+.env
+outputs/
+MASTER_CONTEXT.md
+.claude/skills/
+.cursor/skills/
